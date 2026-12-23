@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated journal article shown as the preferred citation."
+title: "Zadoff-Chu Pilot Generation and Artificial Phase Precoding"
+type: software
+authors:
+  - family-names: "Chen-Hu"
+    given-names: "Kun"
+version: 1.0.0
+date-released: 2026-12-23
+license: EUPL-1.2
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Chen-Hu"
+      given-names: "Kun"
+    - family-names: "Popovski"
+      given-names: "Petar"
+    - family-names: "Armada"
+      given-names: "Ana García"
+  title: "Privacy-Protection of Reference Signals via Transparent Artificial Multipath for ISAC"
+  journal: "IEEE Transactions on Wireless Communications"
+  volume: 25
+  start: 23408
+  end: 23422
+  month: 9
+  year: 2026
+  doi: "10.1109/TWC.2026.3733285"
